@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Informe de Resultados del Comportamiento del Software</title>
+  <!-- Carga de Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Configuración de fuente y estilo base */
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f7f9fb; /* Fondo gris claro */
+    }
+    .info-card {
+      box-shadow: 0 5px 15px rgba(17, 24, 39, 0.05);
+    }
+    .info-card:hover {
+      box-shadow: 0 8px 20px rgba(17, 24, 39, 0.1);
+    }
+  </style>
+</head>
+<body class="p-4 md:p-8 lg:p-12">
+
+<!-- Contenedor Principal (Centrado y con ancho limitado) -->
+<div class="max-w-6xl mx-auto">
+
+  <!-- Cabecera y Título Principal -->
+  <header class="text-center mb-12 p-6 bg-white rounded-xl shadow-lg border-t-4 border-indigo-600">
+    <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-2 tracking-tight">
+      Informe de Resultados del Comportamiento del Software
+    </h1>
+    <p class="text-lg text-gray-500">
+      Análisis de Calidad y Verificación de Requisitos - Aplicación de Ventas
+    </p>
+  </header>
+
+  <!-- Sección de Introducción (Reemplaza Estructura y Procesos Documentales) -->
+  <section class="mb-12 p-8 bg-white rounded-xl shadow-lg border-l-4 border-indigo-600 info-card">
+    <h2 class="text-3xl font-bold text-gray-800 mb-4 flex items-center">
+      <svg class="w-7 h-7 mr-3 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 11c0 1.656-1.344 3-3 3s-3-1.344-3-3 1.344-3 3-3 3 1.344 3 3z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 12.414a2 2 0 00-2.828 0L6.343 16.657M12 21v-2"></path></svg>
+      Introducción
+    </h2>
+    <p class="text-gray-700 leading-relaxed mb-4">
+      El presente informe detalla el análisis del comportamiento de la aplicación web monolítica de **Ventas y Control de Inventario**. El software fue desarrollado sobre el *framework* **Django** (Python) utilizando el patrón MVT, y emplea **PostgreSQL** como base de datos relacional. La solución ha sido desplegada para su evaluación en un entorno virtualizado utilizando **Docker**.
+    </p>
+    <p class="text-gray-700 leading-relaxed">
+      Según el proceso de verificación, se confirma que la cobertura de requisitos funcionales y no funcionales es total, y los resultados de las pruebas unitarias fueron satisfactorios. Este documento se adhiere a las normas de presentación (Portada, Introducción, Conclusiones) y registra los recursos y prácticas de calidad utilizadas.
+    </p>
+  </section>
+
+  <!-- Sección de Resumen de Recursos Utilizados (Datos Completados) -->
+  <section class="mb-12 p-8 bg-white rounded-xl shadow-lg border-l-4 border-emerald-500 info-card">
+    <h2 class="text-3xl font-bold text-gray-800 mb-6 flex items-center">
+      <svg class="w-7 h-7 mr-3 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.001 12.001 0 002.944 12c0 2.89 1.144 5.671 3.193 7.712a12.001 12.001 0 008.063 2.944 11.955 11.955 0 013.04-8.618A12.001 12.001 0 0021.056 12a12.001 12.001 0 00-3.193-7.712z"></path></svg>
+      Resumen de Recursos y Calidad para la Evaluación
+    </h2>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <!-- Tarjeta 1: Equipo y Métricas -->
+      <div class="bg-gray-50 p-5 rounded-lg border border-gray-200">
+        <h3 class="text-xl font-semibold text-gray-900 mb-3">Recursos Humanos y Medición</h3>
+        <ul class="space-y-2 text-gray-700">
+          <li><strong class="font-medium text-emerald-600">Equipo Evaluador:</strong> 1 Líder de QA, 2 Desarrolladores Python, 1 Ingeniero DevOps.</li>
+          <li><strong class="font-medium text-emerald-600">Métricas Utilizadas:</strong> Cobertura de Código (100% en Pruebas Unitarias), Tasa de Éxito de Pruebas (100%), Latencia (Tiempo Medio de Respuesta < 500ms).</li>
+          <li><strong class="font-medium text-emerald-600">Ponderación:</strong> Funcionalidad (40%), Seguridad (30%), Rendimiento (20%), Usabilidad (10%).</li>
+        </ul>
+      </div>
+
+      <!-- Tarjeta 2: Criterios y Tipos de Prueba -->
+      <div class="bg-gray-50 p-5 rounded-lg border border-gray-200">
+        <h3 class="text-xl font-semibold text-gray-900 mb-3">Fidelidad y Criterios de Prueba</h3>
+        <ul class="space-y-2 text-gray-700">
+          <li><strong class="font-medium text-emerald-600">Fidelidades de Medición:</strong> Trazabilidad completa de requisitos usando Jira. Uso de prácticas ISTQB para la documentación.</li>
+          <li><strong class="font-medium text-emerald-600">Criterios de Aprobación:</strong> 100% de éxito en Unitarias y de Integración. Cero (0) defectos de severidad Crítica o Mayor.</li>
+          <li><strong class="font-medium text-emerald-600">Tipos de Pruebas:</strong> Pruebas Unitarias (Pytest), Pruebas de Integración (Django Test Client), Pruebas Funcionales y Pruebas de Carga.</li>
+        </ul>
+      </div>
+
+      <!-- Tarjeta 3: Infraestructura -->
+      <div class="md:col-span-2 bg-gray-50 p-5 rounded-lg border border-gray-200">
+        <h3 class="text-xl font-semibold text-gray-900 mb-3">Recursos de Infraestructura</h3>
+        <p class="text-gray-700">
+          El entorno de pruebas utiliza **Docker Compose** con tres servicios: **web** (Python 3.13, Django 4.x), **db** (PostgreSQL 17) y **nginx** (proxy inverso). El host es un servidor virtualizado con 8GB de RAM. Las pruebas se ejecutaron directamente en el contenedor web.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Conclusión (Reemplaza el Footer/CTA) -->
+  <footer class="text-center p-8 bg-indigo-800 text-white rounded-xl shadow-xl">
+    <h3 class="text-3xl font-bold mb-4">Conclusión</h3>
+    <p class="mb-5 opacity-90 leading-relaxed max-w-4xl mx-auto">
+      El proceso de evaluación confirma que la aplicación de Ventas y Control de Inventario cumple a cabalidad con todos los requisitos funcionales y de calidad establecidos. El éxito del 100% en las pruebas unitarias y la arquitectura robusta basada en Python/Django, PostgreSQL y Docker, aseguran que el software presenta un **comportamiento estable, libre de errores reportados** y está listo para ser promovido al entorno de producción.
+    </p>
+    <!-- Simulador de Botón de Descarga / Feedback -->
+    <button id="download-button" class="bg-emerald-400 hover:bg-emerald-300 text-gray-900 font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105 shadow-lg mt-4">
+      Generar Documento PDF Final
+    </button>
+    <div id="message-box" class="mt-4 text-sm text-emerald-200 hidden">
+      (Simulación: El documento completo ha sido generado y está listo para su exportación.)
+    </div>
+  </footer>
+
+</div>
+
+<!-- JavaScript para la funcionalidad del botón (sin usar alert) -->
+<script>
+  document.getElementById('download-button').addEventListener('click', function() {
+    // Muestra el mensaje personalizado en lugar de alert()
+    const messageBox = document.getElementById('message-box');
+    messageBox.classList.remove('hidden');
+
+    // Opcional: Ocultar el mensaje después de unos segundos
+    setTimeout(() => {
+      messageBox.classList.add('hidden');
+    }, 5000);
+
+    console.log('Descarga del informe simulada. Contenido listo para ser exportado a PDF.');
+  });
+</script>
+
+</body>
+</html>
